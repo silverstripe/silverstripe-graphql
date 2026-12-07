@@ -39,7 +39,7 @@ plugins, including:
 - A `filter` plugin for filtering queries (adds a `filter` argument)
 - A `sort` plugin for sorting queries (adds a `sort` argument)
 
-All of these are defined in the `modelConfig` section of the schema (see [configuring your schema](../getting_started/configuring_your_schema)).
+All of these are defined in the `modelConfig` section of the schema (see [configuring your schema](../01_getting_started/03_configuring_your_schema.md)).
 
 #### Overriding default plugins
 

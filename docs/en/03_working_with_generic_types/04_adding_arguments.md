@@ -77,7 +77,7 @@ queries:
 Rebuild the schema and try the query again without adding a limit in the query. Notice that the IDE is no longer
 yelling at you for a `limit` argument, but the result list is limited to the first 20 items.
 
-Let's take this a step further by turning this in to a proper [paginated result](adding_pagination).
+Let's take this a step further by turning this in to a proper [paginated result](05_adding_pagination.md).
 
 ### Further reading
 

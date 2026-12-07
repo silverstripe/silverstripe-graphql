@@ -30,7 +30,7 @@ configured as the default option for authentication,
 and will attempt to use the current CMS `Member` session for authentication context.
 
 **If you are using the default session-based authentication, please be sure that you have
-not disabled the [CSRF Middleware](csrf_protection). (It is enabled by default).**
+not disabled the [CSRF Middleware](03_csrf_protection.md). (It is enabled by default).**
 
 ### HTTP basic authentication
 
@@ -44,7 +44,7 @@ for CMS permission filtering, whereas the global [`BasicAuth`](api:SilverStripe\
 member in or use it for model security. Note that basic auth will bypass MFA authentication
 so if MFA is enabled it is not recommended that you also use basic auth for GraphQL.
 
-When using HTTP basic authentication, you can feel free to remove the [CSRF Middleware](csrf_protection),
+When using HTTP basic authentication, you can feel free to remove the [CSRF Middleware](03_csrf_protection.md),
 as it just adds unnecessary overhead to the request.
 
 #### In graphiQL

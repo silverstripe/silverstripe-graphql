@@ -108,11 +108,11 @@ And the expected response:
 ```
 
 > [!WARNING]
-> Keep in mind that [plugins](../working_with_DataObjects/query_plugins)
+> Keep in mind that [plugins](../02_working_with_dataobjects/02_query_plugins.md)
 > don't apply in this context - at least without updating the resolver
 > to account for them. Most importantly this means you need to
 > implement your own `canView()` checks. It also means you need
-> to add your own filter functionality, such as [pagination](adding_pagination).
+> to add your own filter functionality, such as [pagination](05_adding_pagination.md).
 
 ## Resolver method arguments
 
@@ -120,7 +120,7 @@ A resolver is executed in a particular query context, which is passed into the m
 
 - `mixed $value`: An optional value of the parent in your data graph.
   Defaults to `null` on the root level, but can be useful to retrieve the object
-  when writing field-specific resolvers (see [Resolver Discovery](resolver_discovery)).
+  when writing field-specific resolvers (see [Resolver Discovery](03_resolver_discovery.md)).
 - `array $args`: An array of optional arguments for this field (which is different from the [Query Variables](https://graphql.org/learn/queries/#variables))
 - `array $context`: An arbitrary array which holds information shared between resolvers.
   Use implementors of [`ContextProvider`](api:SilverStripe\GraphQL\Schema\Interfaces\ContextProvider) to get and set
@@ -175,7 +175,7 @@ class MyResolver
 This is great, but as we write more and more queries for types with more and more fields,
 it's going to get awfully laborious mapping all these resolvers. Let's clean this up a bit by
 adding a bit of convention over configuration, and save ourselves a lot of time to boot. We can do
-that using the [resolver discovery pattern](resolver_discovery).
+that using the [resolver discovery pattern](03_resolver_discovery.md).
 
 ### Further reading
 

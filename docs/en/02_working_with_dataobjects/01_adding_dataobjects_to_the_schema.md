@@ -95,7 +95,7 @@ query {
 
 > [!NOTE]
 > The `... on BlogPage` syntax is called an [inline fragment](https://graphql.org/learn/queries/#inline-fragments).
-> You can learn more about this syntax in the [Inheritance](inheritance) section.
+> You can learn more about this syntax in the [Inheritance](04_inheritance.md) section.
 
 **A mutation:**
 
@@ -345,8 +345,8 @@ App\Model\Product:
 ```
 
 For more information on custom arguments and resolvers, see the
-[adding arguments](../working_with_generic_types/adding_arguments) and
-[resolver discovery](../working_with_generic_types/resolver_discovery) documentation.
+[adding arguments](../03_working_with_generic_types/04_adding_arguments.md) and
+[resolver discovery](../03_working_with_generic_types/03_resolver_discovery.md) documentation.
 
 ### Excluding or customising "*" declarations
 
