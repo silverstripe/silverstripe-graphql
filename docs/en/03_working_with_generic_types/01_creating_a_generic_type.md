@@ -31,7 +31,7 @@ could be something like:
 ```
 
 That's all we have to do for now! We'll need to tell GraphQL how to get this data, but first
-we need to [building a custom query](building_a_custom_query) to see how we can use it.
+we need to [building a custom query](02_building_a_custom_query.md) to see how we can use it.
 
 ### Further reading
 

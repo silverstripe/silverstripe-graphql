@@ -54,7 +54,7 @@ SilverStripe\Control\Director:
     'my-graphql': '%$SilverStripe\GraphQL\Controller.myNewSchema'
 ```
 
-Now, once you have [configured](configuring_your_schema) and [built](building_the_schema) your schema, you
+Now, once you have [configured](03_configuring_your_schema.md) and [built](04_building_the_schema.md) your schema, you
 can access it at `/my-graphql`.
 
 ### Further reading
