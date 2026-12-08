@@ -68,7 +68,7 @@ make much sense to store it in the configuration layer, because it just means yo
 have to `flush=1` every time you make a schema update, which will slow down your builds.
 
 It is recommended that you store your schema YAML **outside of the _config directory** to
-increase performance and remove the need for flushing when you [build your schema](building_the_schema).
+increase performance and remove the need for flushing when you [build your schema](04_building_the_schema.md).
 
 > [!WARNING]
 > This doesn't mean there is never a need to `flush=1` when building your schema. If you were to add a new
@@ -256,9 +256,9 @@ modelConfig:
           paginateList: false
 ```
 
-You can learn more about plugins and resolvers in the [query plugins](../working_with_dataobjects/query_plugins),
-[plugins](../plugins), [building a custom query](../working_with_generic_types/building_a_custom_query#building-a-custom-query),
-and [resolver discovery](../working_with_generic_types) sections.
+You can learn more about plugins and resolvers in the [query plugins](../02_working_with_dataobjects/02_query_plugins.md),
+[plugins](../05_plugins/index.md), [building a custom query](../03_working_with_generic_types/02_building_a_custom_query.md#building-a-custom-query),
+and [resolver discovery](../03_working_with_generic_types/index.md) sections.
 
 ### Defining a basic type
 
@@ -266,7 +266,7 @@ Let's define a generic type for our GraphQL schema.
 
 > [!NOTE]
 > Generic types don't map to `DataObject` classes - they're useful for querying more 'generic' data (hence the name).
-> You'll learn more about adding DataObjects in [working with DataObjects](../working_with_dataobjects).
+> You'll learn more about adding DataObjects in [working with DataObjects](../02_working_with_dataobjects/index.md).
 
 ```yml
 # app/_graphql/types.yml
@@ -301,8 +301,8 @@ Often times, you may want to do both: `[String!]!`
 > (i.e. `'[String]'`, not `[String]`), otherwise it's valid YAML that will get parsed as an array!
 
 That's all there is to it! To learn how we can take this further, check out the
-[working with generic types](../working_with_generic_types) documentation. Otherwise,
-let's get started on [**adding some DataObjects**](../working_with_dataobjects).
+[working with generic types](../03_working_with_generic_types/index.md) documentation. Otherwise,
+let's get started on [**adding some DataObjects**](../02_working_with_dataobjects/index.md).
 
 ### Further reading
 
