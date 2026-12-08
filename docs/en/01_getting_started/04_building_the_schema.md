@@ -11,7 +11,7 @@ icon: hammer
 ## Building the schema
 
 The primary API surface of the `silverstripe/graphql` module is the YAML configuration, along
-with some [procedural configuration](using_procedural_code). It is important to understand
+with some [procedural configuration](05_using_procedural_code.md). It is important to understand
 that **none of this configuration gets interpreted at runtime**. Loading the schema configuration
 (which we refer to as the "schema definition") at runtime and converting it to executable code
 has dire effects on performance, making API requests slower and slower as the schema grows larger.
@@ -88,7 +88,7 @@ Anything influencing the output of the schema will require a build. This could i
 tangential changes such as:
 
 - Updating the `$db` array (or relationships) of a `DataObject` class that has `fields: '*'` (i.e. include all fields on that class in the schema).
-- Adding a new resolver for a type that uses [resolver discovery](../working_with_generic_types/resolver_discovery)
+- Adding a new resolver for a type that uses [resolver discovery](../03_working_with_generic_types/03_resolver_discovery.md)
 - Adding an extension to a `DataObject` class
 - Adding a new subclass of a `DataObject` class that is already exposed
 
@@ -100,12 +100,12 @@ It is not meant to be accessible through your webserver, Which is ensured by kee
 
 Additional files are generated for CMS operation in `public/_graphql/`, and
 those *are* meant to be accessible through your webserver.
-See [Tips and Tricks: Schema Introspection](../tips_and_tricks#schema-introspection)
+See [Tips and Tricks: Schema Introspection](../07_tips_and_tricks.md#schema-introspection)
 to find out how to generate these files for your own schema.
 
 > [!CAUTION]
 > While it is safe for you to view these files, you should not manually alter them. If you need to make a change
-> to your GraphQL schema, you should [update the schema definition](configuring_your_schema) and rebuild your schema.
+> to your GraphQL schema, you should [update the schema definition](03_configuring_your_schema.md) and rebuild your schema.
 
 ### Further reading
 
